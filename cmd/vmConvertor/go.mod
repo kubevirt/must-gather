@@ -1,6 +1,6 @@
 module github.com/kubevirt/must-gather/cmd/vmConvertor
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/fxamacker/cbor/v2 v2.9.0 // indirect
@@ -23,7 +23,7 @@ require (
 	golang.org/x/oauth2 v0.32.0 // indirect
 	golang.org/x/sys v0.37.0 // indirect
 	golang.org/x/term v0.36.0 // indirect
-	golang.org/x/text v0.30.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	golang.org/x/time v0.14.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	k8s.io/apimachinery v0.34.1
